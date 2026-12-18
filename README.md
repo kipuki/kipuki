@@ -50,12 +50,6 @@ Provided are samples of my recent research and development tool projects.
 
 ## Mobile Development
 
-I have worked on two mobile applications, which can be found below.
-
-<a href="https://github.com/yousefalshaikh17/object-detector-app-for-tourists" target="_blank">
-  <img align="left" src="https://github-readme-stats.vercel.app/api/pin/?username=kipuki&repo=object-detector-app-for-tourists&theme=transparent&description_lines_count=2&" />
-</a>
-
 <a href="https://github.com/yousefalshaikh17/plant-simulator-game-ios" target="_blank">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=kipuki&repo=plant-simulator-game-ios&theme=transparent&description_lines_count=2&" />
 </a>
