@@ -16,21 +16,21 @@ My development highlights can be found below. I plan on open sourcing more of my
 I have worked on several game development projects across multiple platforms. Some projects shown below are components for published works.
 
 <div>
-  <a href="https://github.com/yousefalshaikh17/Xeno-Crisis" target="_blank">
+  <a href="https://github.com/kipuki/Xeno-Crisis" target="_blank">
     <img align="left" src="https://github-readme-stats.vercel.app/api/pin/?username=kipuki&repo=Xeno-Crisis&theme=transparent&description_lines_count=2&" />
   </a>
 
-  <a href="https://github.com/yousefalshaikh17/2d-game-engine" target="_blank">
+  <a href="https://github.com/kipuki/2d-game-engine" target="_blank">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=kipuki&repo=2d-game-engine&theme=transparent&description_lines_count=2&" />
   </a>
 </div>
 <br>
 <div>
-  <a href="https://github.com/yousefalshaikh17/3d-game-console-museum" target="_blank">
+  <a href="https://github.com/kipuki/3d-game-console-museum" target="_blank">
     <img align="left" src="https://github-readme-stats.vercel.app/api/pin/?username=kipuki&repo=3d-game-console-museum&theme=transparent&description_lines_count=2&" />
   </a>
 
-  <a href="https://github.com/yousefalshaikh17/x-marks-the-spot" target="_blank">
+  <a href="https://github.com/kipuki/x-marks-the-spot" target="_blank">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=kipuki&repo=x-marks-the-spot&theme=transparent&description_lines_count=2&" />
   </a>
 </div>
@@ -39,18 +39,18 @@ I have worked on several game development projects across multiple platforms. So
 
 Provided are samples of my recent research and development tool projects.
 
-<a href="https://github.com/yousefalshaikh17/protein_mesh_simulated_annealing" target="_blank">
+<a href="https://github.com/kipuki/protein_mesh_simulated_annealing" target="_blank">
   <img align="left" src="https://github-readme-stats.vercel.app/api/pin/?username=kipuki&repo=protein_mesh_simulated_annealing&theme=transparent&description_lines_count=2" />
 </a>
 
 
-<a href="https://github.com/yousefalshaikh17/lua-unit-testing-library" target="_blank">
+<a href="https://github.com/kipuki/lua-unit-testing-library" target="_blank">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=kipuki&repo=lua-unit-testing-library&theme=transparent&description_lines_count=2" />
 </a>
 
 ## Mobile Development
 
-<a href="https://github.com/yousefalshaikh17/plant-simulator-game-ios" target="_blank">
+<a href="https://github.com/kipuki/plant-simulator-game-ios" target="_blank">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=kipuki&repo=plant-simulator-game-ios&theme=transparent&description_lines_count=2&" />
 </a>
 
@@ -58,14 +58,14 @@ Provided are samples of my recent research and development tool projects.
 
 These stats demonstrate my activity on GitHub!
 
-[![Stats](https://github-readme-stats.vercel.app/api/?username=kipuki&show_icons=true&theme=transparent)](https://github.com/yousefalshaikh17?tab=repositories)
+[![Stats](https://github-readme-stats.vercel.app/api/?username=kipuki&show_icons=true&theme=transparent)](https://github.com/kipuki?tab=repositories)
 
 
 ## GitHub Top Languages
 
 For fun, here are my top languages according to GitHub! This chart has been weighted with values recommended by the developer.
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=kipuki&layout=donut&theme=transparent&langs_count=6&size_weight=0.5&count_weight=0.5&exclude_repo=leetcode-practice)](https://github.com/yousefalshaikh17?tab=repositories)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=kipuki&layout=donut&theme=transparent&langs_count=6&size_weight=0.5&count_weight=0.5&exclude_repo=leetcode-practice)](https://github.com/kipuki?tab=repositories)
 
 
 
